@@ -41,11 +41,25 @@ def generate_replies(text: str, settings: Settings) -> List[Dict]:
     except Exception:
         pass
 
-    parts = [p.strip() for p in content.split("\\n---\\n") if p.strip()]
+    # 如果 JSON 解析失敗，嘗試解析文字格式
+    parts = [p.strip() for p in content.split("\n---\n") if p.strip()]
     out = []
     tones = ["保守", "中性", "積極"]
-    for i, p in enumerate(parts[:3]):
-        out.append({"tone": tones[i], "risk_level": "low", "reply": p})
+    
+    # 確保至少有 3 個建議
+    for i in range(3):
+        if i < len(parts):
+            out.append({"tone": tones[i], "risk_level": "low" if i == 0 else "mid" if i == 1 else "high", "reply": parts[i]})
+        else:
+            # 如果沒有足夠的建議，複製第一個並調整
+            base_reply = parts[0] if parts else content[:500]
+            if i == 1:  # 中性
+                out.append({"tone": "中性", "risk_level": "mid", "reply": base_reply.replace("保守", "中性").replace("謹慎", "平衡")})
+            elif i == 2:  # 積極
+                out.append({"tone": "積極", "risk_level": "high", "reply": base_reply.replace("保守", "積極").replace("謹慎", "主動")})
+            else:  # 保守
+                out.append({"tone": "保守", "risk_level": "low", "reply": base_reply})
+    
     if not out:
         out = [{"tone": "中性", "risk_level": "low", "reply": content[:500]}]
     return out
