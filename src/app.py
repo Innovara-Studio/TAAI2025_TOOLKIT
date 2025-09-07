@@ -13,15 +13,14 @@ settings = Settings()
 
 overlay = None
 
-
 def handle_trigger():
     print("[DEBUG] 熱鍵觸發！")
     try:
-        # 擷取螢幕
+        # 截圖
         img = capture_active_or_full()
         print("[DEBUG] 螢幕擷取完成")
         
-        # 使用 OCR 讀取文字
+        # OCR 識別
         text = ocr_to_text(img, settings)
         print(f"[DEBUG] OCR 文字: {text[:200]}...")
         
@@ -45,7 +44,6 @@ def handle_trigger():
         import traceback
         traceback.print_exc()
 
-
 def main():
     print("Teams 對話輔助器啟動中...")
     print(f"API Key: {settings.OPENAI_API_KEY[:20]}...")
@@ -67,7 +65,6 @@ def main():
     overlay = SuggestionOverlay(settings)
     print("程式已啟動，等待熱鍵觸發...")
     sys.exit(app.exec())
-
 
 if __name__ == "__main__":
     main()
