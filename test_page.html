@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Teams 對話輔助器測試頁面</title>
+    <style>
+        body { 
+            font-family: "Microsoft JhengHei", Arial, sans-serif; 
+            font-size: 24px; 
+            margin: 50px; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+        }
+        h1 { 
+            color: #fff; 
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .test-section {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 2px solid rgba(255,255,255,0.3);
+        }
+        .highlight {
+            background: rgba(255,255,255,0.2);
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1> Teams 對話輔助器測試頁面</h1>
+    
+    <div class="test-section">
+        <h2> 測試文字內容</h2>
+        <div class="highlight">
+            <strong>主管：</strong>專案進度如何？預計什麼時候可以完成？
+        </div>
+        <div class="highlight">
+            <strong>同事：</strong>目前遇到一些技術難題，需要更多時間來解決。
+        </div>
+        <div class="highlight">
+            <strong>客戶：</strong>希望能夠提前看到初步成果，可以安排會議嗎？
+        </div>
+    </div>
+    
+    <div class="test-section">
+        <h2> 測試說明</h2>
+        <p>1. 請截圖這個頁面</p>
+        <p>2. 按 PrintScreen 鍵觸發 OCR 識別</p>
+        <p>3. 查看 AI 生成的回覆建議</p>
+        <p>4. 點擊建議按鈕測試貼上功能</p>
+    </div>
+    
+    <div class="test-section">
+        <h2> 預期結果</h2>
+        <p>程式應該能識別出上述對話內容，並生成三種不同風格的回覆建議：</p>
+        <ul>
+            <li>保守風格 - 謹慎、禮貌的回覆</li>
+            <li>中性風格 - 平衡、專業的回覆</li>
+            <li>積極風格 - 主動、積極的回覆</li>
+        </ul>
+    </div>
+</body>
+</html>

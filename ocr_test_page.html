@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OCR 測試頁面</title>
+    <style>
+        body {
+            font-family: 'Microsoft JhengHei', Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            text-align: center;
+            color: #fff;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        .test-section {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #4CAF50;
+        }
+        .test-section h2 {
+            color: #4CAF50;
+            margin-top: 0;
+        }
+        .highlight {
+            background: rgba(255, 255, 0, 0.3);
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .instruction {
+            background: rgba(255, 193, 7, 0.2);
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #FFC107;
+            margin: 20px 0;
+        }
+        .code-block {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            margin: 10px 0;
+            border-left: 4px solid #2196F3;
+        }
+        .team-message {
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .team-message .sender {
+            font-weight: bold;
+            color: #1976D2;
+        }
+        .team-message .time {
+            font-size: 0.8em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1> OCR 測試頁面</h1>
+        
+        <div class="instruction">
+            <h3> 測試說明</h3>
+            <p>這個頁面包含各種文字內容，用來測試 OCR 識別功能：</p>
+            <ol>
+                <li>開啟 Teams 對話輔助器測試工具</li>
+                <li>對這個頁面進行截圖（按 PrintScreen 或點擊手動截圖）</li>
+                <li>檢查 OCR 是否正確識別文字</li>
+                <li>測試 LLM 是否能根據識別的文字生成建議</li>
+            </ol>
+        </div>
+
+        <div class="test-section">
+            <h2> 基本文字測試</h2>
+            <p>這是一段基本的繁體中文文字，用來測試 OCR 對中文的識別能力。</p>
+            <p>包含各種標點符號：，。！？；：""''（）【】《》</p>
+            <p>數字測試：1234567890 一二三四五六七八九十</p>
+            <p>英文測試：Hello World! This is a test for OCR recognition.</p>
+        </div>
+
+        <div class="test-section">
+            <h2> 職場對話模擬</h2>
+            <div class="team-message">
+                <div class="sender">張經理</div>
+                <div class="time">今天 下午 2:30</div>
+                <p>Hi 小明，請問昨天的專案報告完成了嗎？客戶在詢問進度。</p>
+            </div>
+            
+            <div class="team-message">
+                <div class="sender">李主管</div>
+                <div class="time">今天 下午 2:45</div>
+                <p>@小明 明天的會議需要準備簡報，記得帶筆電和簡報筆。</p>
+            </div>
+            
+            <div class="team-message">
+                <div class="sender">王總監</div>
+                <div class="time">今天 下午 3:00</div>
+                <p>各位同事，本週五的團隊聚餐改到下週一，地點不變。</p>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2> 數字和符號測試</h2>
+            <div class="code-block">
+                專案編號：PRJ-2024-001
+                預算金額：,250,000
+                完成進度：85%
+                聯絡電話：(02) 1234-5678
+                電子郵件：test@company.com
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h2> 表格內容測試</h2>
+            <table style="width: 100%; background: rgba(255, 255, 255, 0.9); color: #333; border-collapse: collapse;">
+                <tr style="background: #f0f0f0;">
+                    <th style="padding: 10px; border: 1px solid #ddd;">專案名稱</th>
+                    <th style="padding: 10px; border: 1px solid #ddd;">負責人</th>
+                    <th style="padding: 10px; border: 1px solid #ddd;">進度</th>
+                    <th style="padding: 10px; border: 1px solid #ddd;">狀態</th>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ddd;">網站改版</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">張小明</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">90%</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">進行中</td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; border: 1px solid #ddd;">APP 開發</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">李美華</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">75%</td>
+                    <td style="padding: 10px; border: 1px solid #ddd;">進行中</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="test-section">
+            <h2> 測試重點</h2>
+            <p>請特別注意以下內容的識別準確度：</p>
+            <ul>
+                <li><span class="highlight">繁體中文字符</span> - 測試中文識別能力</li>
+                <li><span class="highlight">英文大小寫</span> - 測試英文識別能力</li>
+                <li><span class="highlight">數字和符號</span> - 測試特殊字符識別</li>
+                <li><span class="highlight">表格結構</span> - 測試複雜版面識別</li>
+                <li><span class="highlight">對話內容</span> - 測試實際使用場景</li>
+            </ul>
+        </div>
+
+        <div class="instruction">
+            <h3> 測試步驟</h3>
+            <ol>
+                <li>執行測試工具：<code>python ocr_test_tool.py</code></li>
+                <li>對這個頁面進行截圖</li>
+                <li>檢查 OCR 識別結果是否正確</li>
+                <li>測試 LLM 建議生成功能</li>
+                <li>確認整個流程運作正常</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
