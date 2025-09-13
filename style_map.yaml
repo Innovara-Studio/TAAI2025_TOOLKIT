@@ -1,0 +1,20 @@
+﻿# 樣式對映：左邊是原稿樣式名；右邊是 splnproc2501 樣板中的樣式名
+# 請依您「樣板 .docx」實際樣式名稱調整
+heading_map:
+  "Heading 1": "Heading 1"
+  "Heading 2": "Heading 2"
+  "Heading 3": "Heading 3"
+
+paragraph_map:
+  "Normal": "Normal"
+  "Title": "Title"
+  "Subtitle": "Subtitle"
+  "Abstract": "Abstract"
+  "Keywords": "Keywords"
+  "Caption": "Caption"
+  "Figure Caption": "Caption"
+  "Table Caption": "Table Caption"
+  "Reference": "References"
+  "References": "References"
+
+reference_style: "References"
